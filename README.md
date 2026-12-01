@@ -11,7 +11,7 @@
 
 ```console
 $ whoami
-ivek
+ivan
 
 $ cat fun-fact.txt
 sometimes waking up at 5am just to read books
