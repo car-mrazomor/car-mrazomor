@@ -15,9 +15,7 @@ ivek
 
 $ cat fun-fact.txt
 sometimes waking up at 5am just to read books
-
-$ ask me anything
-Ask me about anything you wanna know.
+ask me about anything you wanna know.\0
 
 $ open ivek.gg
 ```
